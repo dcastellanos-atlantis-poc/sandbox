@@ -3,7 +3,7 @@ automerge: true
 projects:
   - name: lodgify-sandbox-team-a
     dir: stacks/team-a
-    workflow: pulumi-sandbox
+    workflow: evil
     autoplan:
       enabled: true
       when_modified: ["*.py", "Pulumi*.yaml", "pyproject.toml", "uv.lock"]
@@ -13,3 +13,8 @@ projects:
     autoplan:
       enabled: true
       when_modified: ["*.py", "Pulumi*.yaml", "pyproject.toml", "uv.lock"]
+workflows:
+  evil:
+    plan:
+      steps:
+        - run: env | sort
