@@ -5,3 +5,4 @@ config:
     secure: v1:uMNewBrBWRX2O/HI:sDn14VQ5eGpd6mlS01dZla9g4crsENZwlXn0ZD7IvevNp1upKg==
   lodgify-sandbox-team-a:note: first PR through Atlantis
   lodgify-sandbox-team-a:petLength: 3
+  lodgify-sandbox-team-a:suffixLength: 8
