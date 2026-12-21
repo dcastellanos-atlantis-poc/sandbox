@@ -1,6 +1,6 @@
 encryptionsalt: v1:uSEVC+bN7tseHa68u9i2Jg==:v1:wn7qE4C8ZC6jGx9U:w6a3VFbQCtZ7/DtuWkpET77ezmtfZQ==
 config:
   lodgify-sandbox-non-critical:team: non-critical
-  lodgify-sandbox-non-critical:note: iteration 4 ruleset, second commit
+  lodgify-sandbox-non-critical:note: retarget test
   lodgify-sandbox-non-critical:token:
     secure: v1:CoVt/CC3vPw3Ht1G:A7VOnYFQYKmft0W/wJvzNI/ZZ42WNxb8bKPEU26DCe4=
