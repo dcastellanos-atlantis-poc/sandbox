@@ -1,6 +1,6 @@
 encryptionsalt: v1:07JxmAheXpAVL1HnzoXN0g==:v1:aepmnwrQwlQ9hP8K:ssN5+zERA91XlSHO1CYqoX+lAk01FA==
 config:
   lodgify-sandbox-critical:team: critical
-  lodgify-sandbox-critical:note: hello
+  lodgify-sandbox-critical:note: first apply via critical
   lodgify-sandbox-critical:token:
     secure: v1:MC6Nh6wAcPQXH6p6:DzTwUSi13PL2/dHAsZqkIaOgzmSvYRBJlEZBLU/vua8=
