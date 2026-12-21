@@ -4,3 +4,4 @@ config:
   lodgify-sandbox-non-critical:token:
     secure: v1:CoVt/CC3vPw3Ht1G:A7VOnYFQYKmft0W/wJvzNI/ZZ42WNxb8bKPEU26DCe4=
   lodgify-sandbox-non-critical:note: burst request 5
+  lodgify-sandbox-non-critical:petLength: 4
