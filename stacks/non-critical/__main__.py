@@ -32,3 +32,5 @@ token = cfg.require_secret("token")
 
 pulumi.export("name", pulumi.Output.concat(pet.id, "-", suffix.result))
 pulumi.export("tokenLength", token.apply(len))
+
+# touched by the self-service bot
