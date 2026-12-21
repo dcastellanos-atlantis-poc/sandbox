@@ -1,0 +1,7 @@
+name: lodgify-sandbox-critical
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
+description: Fake stack for the Atlantis PoC (IDP-73), environment critical (iteration 3)

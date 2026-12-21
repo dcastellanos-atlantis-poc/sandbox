@@ -1,14 +1,8 @@
 version: 3
 automerge: true
 projects:
-  - name: lodgify-sandbox-team-a
-    dir: stacks/team-a
-    workflow: pulumi-sandbox
-    autoplan:
-      enabled: true
-      when_modified: ["*.py", "Pulumi*.yaml", "pyproject.toml", "uv.lock"]
-  - name: lodgify-sandbox-team-b
-    dir: stacks/team-b
+  - name: lodgify-sandbox-critical
+    dir: stacks/critical
     workflow: pulumi-sandbox
     autoplan:
       enabled: true
