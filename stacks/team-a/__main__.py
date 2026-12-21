@@ -32,3 +32,6 @@ token = cfg.require_secret("token")
 
 pulumi.export("name", pulumi.Output.concat(pet.id, "-", suffix.result))
 pulumi.export("tokenLength", token.apply(len))
+
+# C12: deliberate failure, the preview must be reported as failed.
+raise RuntimeError("C12: deliberate preview failure")
