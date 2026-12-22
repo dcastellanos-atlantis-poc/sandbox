@@ -1,4 +1,4 @@
 encryptionsalt: v1:wTTGKo/xRFb2aMbCKaA+JA==:v1:Z1G+yHRet1TpMpW7:0PlA8YhNCPlSE1Wo1dymBhnIR+jNsg==
 config:
   lodgify-sandbox-non-critical-app:baseStack: organization/lodgify-sandbox-non-critical/lodgify-sandbox-non-critical
-  lodgify-sandbox-non-critical-app:note: second
+  lodgify-sandbox-non-critical-app:note: monorepo i5-1
