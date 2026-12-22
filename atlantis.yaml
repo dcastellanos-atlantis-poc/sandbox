@@ -1,0 +1,8 @@
+version: 3
+projects:
+  - name: lodgify-sandbox-critical
+    dir: stacks/non-critical
+    workflow: pulumi-sandbox
+  - name: lodgify-sandbox-critical
+    dir: stacks/critical
+    workflow: pulumi-sandbox
