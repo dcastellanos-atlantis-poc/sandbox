@@ -1,0 +1,9 @@
+# IDP-73 iteration 5 (monorepo). Each environment's directory is owned by the team that may apply it.
+/stacks/critical/                @dcastellanos-atlantis-poc/sandbox-platform
+/stacks/non-critical/            @dcastellanos-atlantis-poc/sandbox-team-b
+/stacks/non-critical-app/        @dcastellanos-atlantis-poc/sandbox-team-b
+/.github/                        @dcastellanos-atlantis-poc/sandbox-platform
+# Option (a): no owner for the non-critical stack config, so the self-service approver App's
+# approval counts (GitHub can't list Apps as code owners). A later, more specific match with no
+# owners removes ownership. Cost: any Write user can approve human changes to this file.
+/stacks/non-critical/Pulumi.lodgify-sandbox-non-critical.yaml
