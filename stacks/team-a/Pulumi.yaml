@@ -1,7 +1,0 @@
-name: lodgify-sandbox-team-a
-runtime:
-  name: python
-  options:
-    toolchain: uv
-    virtualenv: .venv
-description: Fake stack for the Atlantis PoC (IDP-73), owned by sandbox team a

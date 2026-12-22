@@ -1,0 +1,7 @@
+name: lodgify-sandbox-non-critical-app
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
+description: Second stack of the non-critical environment; reads the base stack's output (multi-stack check)
