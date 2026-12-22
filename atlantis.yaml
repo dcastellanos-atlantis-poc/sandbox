@@ -4,6 +4,15 @@ projects:
   - name: lodgify-sandbox-non-critical
     dir: stacks/non-critical
     workflow: pulumi-sandbox
+    execution_order_group: 1
+    autoplan:
+      enabled: true
+      when_modified: ["*.py", "Pulumi*.yaml", "pyproject.toml", "uv.lock"]
+  - name: lodgify-sandbox-non-critical-app
+    dir: stacks/non-critical-app
+    workflow: pulumi-sandbox
+    execution_order_group: 2
+    depends_on: [lodgify-sandbox-non-critical]
     autoplan:
       enabled: true
       when_modified: ["*.py", "Pulumi*.yaml", "pyproject.toml", "uv.lock"]
