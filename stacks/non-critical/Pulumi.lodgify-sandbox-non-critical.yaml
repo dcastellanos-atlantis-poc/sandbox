@@ -4,4 +4,4 @@ config:
   lodgify-sandbox-non-critical:token:
     secure: v1:CoVt/CC3vPw3Ht1G:A7VOnYFQYKmft0W/wJvzNI/ZZ42WNxb8bKPEU26DCe4=
   lodgify-sandbox-non-critical:suffixLength: 12
-  lodgify-sandbox-non-critical:note: monorepo i5-6
+  lodgify-sandbox-non-critical:note: iteration 6 G13 locks
