@@ -1,0 +1,7 @@
+name: lodgify-atlantis-poc
+runtime:
+  name: python
+  options:
+    toolchain: uv
+    virtualenv: .venv
+description: Dummy stack for the Atlantis PoC on factory (IDP-73 phase 2a). No cloud resources; state in gs://idp-73-atlantis-poc-state
