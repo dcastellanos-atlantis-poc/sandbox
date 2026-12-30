@@ -2,6 +2,7 @@
 /stacks/critical/                @dcastellanos-atlantis-poc/sandbox-platform
 /stacks/non-critical/            @dcastellanos-atlantis-poc/sandbox-team-b
 /stacks/non-critical-app/        @dcastellanos-atlantis-poc/sandbox-team-b
+/stacks/atlantis-poc/            @dcastellanos-atlantis-poc/sandbox-platform
 /.github/                        @dcastellanos-atlantis-poc/sandbox-platform
 # Option (a): no owner for the non-critical stack config, so the self-service approver App's
 # approval counts (GitHub can't list Apps as code owners). A later, more specific match with no
