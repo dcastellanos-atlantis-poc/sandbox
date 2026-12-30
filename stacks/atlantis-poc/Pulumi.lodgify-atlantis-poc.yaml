@@ -2,4 +2,5 @@ encryptionsalt: v1:ybFA1UTRXLpknGo8Iu40zg==:v1:245n8EdrCkReLkq2:j/NEw8I2HJ0ZX7ff
 config:
   lodgify-atlantis-poc:token:
     secure: v1:70/rm3dLRlNWJR+h:NdjTXe53sZcJMezvzNUsvUuJDMiXdhB/kRQ7+lXuY+G28cSYLVVmjLtYq5BsCz6d
-  lodgify-atlantis-poc:note: phase 2a G0
+  lodgify-atlantis-poc:note: phase 2a G10
+  lodgify-atlantis-poc:sleepOnApply: 120
